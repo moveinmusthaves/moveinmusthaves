@@ -40,3 +40,25 @@ footer span{margin-right:auto}
 .doc p,.doc li{max-width:66ch}
 .doc ul{padding-left:22px;margin:8px 0}
 .doc li+li{margin-top:6px}
+
+/* shop page */
+.slim .hero-in{display:block;padding-block:clamp(26px,4vw,44px)}
+.slim h1{font-size:clamp(34px,5vw,52px)}
+.slim .lede{margin:10px 0 0;max-width:none;font-size:17px}
+.look{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.look+.look{margin-top:clamp(48px,7vw,80px)}
+.look h2{margin-bottom:8px}
+.photo{position:relative}
+.photo img{display:block;width:100%;height:auto;border-radius:16px}
+.tag{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;display:grid;place-items:center;text-decoration:none}
+.tag span{width:30px;height:30px;border-radius:50%;background:#fff;color:#123f44;font-weight:800;font-size:15px;line-height:30px;text-align:center;box-shadow:0 1px 6px rgba(0,0,0,.45)}
+.tag:hover span,.tag:focus-visible span{background:var(--amber)}
+.tag:focus-visible,.finds a:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.finds{list-style:none;margin:20px 0;padding:0}
+.finds li{border-top:1px solid var(--rule)}
+.finds a{display:grid;grid-template-columns:30px minmax(0,1fr);gap:14px;align-items:center;min-height:60px;padding:8px 0;color:var(--ink);font-weight:600;text-decoration:none}
+.finds a:hover span{text-decoration:underline}
+.finds b{width:30px;height:30px;border-radius:50%;background:var(--teal);color:#fff;font-weight:800;font-size:15px;line-height:30px;text-align:center}
+.finds small{display:block;font-weight:400;font-size:15px;color:var(--mute)}
+.small{font-size:15px;color:var(--mute)}
+@media(max-width:720px){.look{grid-template-columns:minmax(0,1fr)}}
